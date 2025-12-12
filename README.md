@@ -1,1 +1,2 @@
-# ce-configs-minecraft
+# configs-minecraft
+Optimized Minecraft Configs
