@@ -1,0 +1,32 @@
+[
+  {
+    "uuid": "00000000-0000-0000-0000-000000000000",
+    "name": "SoakBot_0",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "00000000-0000-0000-0000-000000000001",
+    "name": "SoakBot_1",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "00000000-0000-0000-0000-000000000002",
+    "name": "SoakBot_2",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "00000000-0000-0000-0000-000000000003",
+    "name": "SoakBot_3",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "00000000-0000-0000-0000-000000000004",
+    "name": "SoakBot_4",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  }
+]
